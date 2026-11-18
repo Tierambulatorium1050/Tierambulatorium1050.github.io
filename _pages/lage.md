@@ -5,7 +5,7 @@ image: "/assets/images/kontakt.jpg"
 author_profile: false
 layout: single
 permalink: /lage/
-canonical_url: 'https://vetcat.at/'
+canonical_url: 'https://vetcat.at/lage/'
 header:
   overlay_color: "#000"
   overlay_filter: "0.5"
