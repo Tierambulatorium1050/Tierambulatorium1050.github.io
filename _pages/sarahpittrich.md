@@ -5,6 +5,7 @@ image: "/assets/images/sarah.jpg"
 layout: single
 permalink: /team/sarahpittrich/
 canonical_url: 'https://vetcat.at/team/'
+sitemap: false
 header:
   overlay_color: "#000"
   overlay_filter: "0.5"

@@ -5,6 +5,7 @@ image: "/assets/images/jennifer.jpg"
 layout: single
 permalink: /team/jennifermalandi/
 canonical_url: 'https://vetcat.at/team/'
+sitemap: false
 header:
   overlay_color: "#000"
   overlay_filter: "0.5"

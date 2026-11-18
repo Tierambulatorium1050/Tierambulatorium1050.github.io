@@ -5,6 +5,7 @@ image: "/assets/images/gottfried.jpeg"
 layout: single
 permalink: /team/gottfriednemec/
 canonical_url: 'https://vetcat.at/team/'
+sitemap: false
 header:
   overlay_color: "#000"
   overlay_filter: "0.5"
