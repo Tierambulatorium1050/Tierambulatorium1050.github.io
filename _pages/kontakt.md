@@ -17,7 +17,7 @@ Mag. Corinna Rotsejdl
 Arbeitergasse 4/4, 1050 Wien  
 <i class="fas fa-fw fa-envelope"></i> <a href="mailto:praxis@vetcat.at">praxis@vetcat.at</a>  
 <i class="fas fa-fw fa-phone"></i> <a href="tel:+4315454976">+43 1 54 54 976</a>
-{: .notice}
+{: .notice .praxis-kontakt}
 
 
 <div data-nosnippet markdown="1">

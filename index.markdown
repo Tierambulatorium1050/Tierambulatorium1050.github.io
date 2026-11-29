@@ -6,16 +6,19 @@ classes: wide
 author_profile: false
 image: "/assets/images/team-comic-2026-v-formation-comic.webp"
 excerpt: "Liebevolle Tierärztinnen und Tierärzte, modernste Geräte - Ihr Haustier in besten Händen!"
+tagline: "Mo–Fr 9:30–19:00 Uhr · Sa 9:30–13:30 Uhr"
 header:
   overlay_color: "#000"
-  overlay_filter: "0.45"
+  overlay_filter: "0.62"
   overlay_image: /assets/images/team-comic-2026-v-formation-comic.webp
   image_description: "Gezeichnetes Team der Tierarztpraxis am Bacherplatz in V-Formation mit weißem Hund"
   image_width: 1774
   image_height: 887
   actions:
-    - label: "Termin buchen!"
+    - label: "Termin buchen"
       url: "/buchungstool/"
+    - label: "Ordination anrufen"
+      url: "tel:+4315454976"
 ---
 
 ## Liebe Tierbesitzerinnen und Tierbesitzer,
@@ -24,7 +27,7 @@ header:
 **Adresse:** Arbeitergasse 4/4, 1050 Wien  
 **Telefon:** [+43 1 54 54 976](tel:+4315454976)  
 **E-Mail:** [praxis@vetcat.at](mailto:praxis@vetcat.at)
-{: .notice}
+{: .notice .praxis-kontakt}
 
 Mag. Corinna Rotsejdl und das Team der Tierarztpraxis am Bacherplatz kümmern sich gerne um alle medizinischen Bedürfnisse Ihres Haustieres. Dabei ist uns persönliche Beratung und Betreuung besonders wichtig.
 

@@ -2,3 +2,6 @@
 <link rel="stylesheet" href="{{ '/assets/css/karriere.css' | relative_url }}">
 {% include karriere-schema.html %}
 {% endif %}
+{% if page.path == "index.markdown" or page.url == "/" or page.url == "/buchungstool/" or page.url == "/kontakt/" %}
+<link rel="stylesheet" href="{{ '/assets/css/praxiskontakt.css' | relative_url }}">
+{% endif %}
