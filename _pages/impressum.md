@@ -21,7 +21,7 @@ Arbeitergasse 4/4<br />
 Österreich<br />
 Website: [vetcat.at](https://vetcat.at)<br />
 UID Nummer: ATU77816026<br />
-Tel.:<a href="tel: +43 1 54 54 976">+43 1 54 54 976</a><br />
+Tel.:<a href="tel:+4315454976">+43 1 54 54 976</a><br />
 E-Mail: [praxis@vetcat.at](mailto:praxis@vetcat.at)
 
 **Hinweis: neue Inhaberin seit 1.3.2022**

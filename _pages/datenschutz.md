@@ -103,5 +103,5 @@ Tierarztpraxis am Bacherplatz<br />
 Mag. Corinna Rotsejdl<br />
 Arbeitergasse 4/4<br />
 1050 Wien<br />
-Tel.: <a href="tel:+43 1 54 54 976">+43 1 54 54 976</a><br />
+Tel.: <a href="tel:+4315454976">+43 1 54 54 976</a><br />
 E-Mail: <i class="fas fa-fw fa-envelope"></i> <a href="mailto:praxis@vetcat.at">praxis@vetcat.at</a>  

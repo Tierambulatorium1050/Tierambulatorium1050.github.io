@@ -37,7 +37,7 @@ Nuestro consultorio veterinario, ubicado en el distrito 5 de Viena, está equipa
 
 Ofrecemos consultas en alemán, inglés, español y [húngaro](/magyar/). Indíquenos su idioma preferido al reservar la cita.
 
-Para disminuir el tiempo de espera, le pedimos que haga una cita previa, puede ser en nuestro [calendario de citas en línea (está solo disponible en alemán, pero es muy fácil de usar)](/buchungstool/) o estaremos atentos de atenderlos en nuestro teléfono +43 1 54 54 976.
+Para disminuir el tiempo de espera, le pedimos que haga una cita previa, puede ser en nuestro [calendario de citas en línea (está solo disponible en alemán, pero es muy fácil de usar)](/buchungstool/) o estaremos atentos de atenderlos en nuestro teléfono [+43 1 54 54 976](tel:+4315454976).
 
 Esperamos su visita.
 
@@ -47,7 +47,7 @@ Esperamos su visita.
 Tierarztpraxis am Bacherplatz - Mag. Corinna Rotsejdl  
 Arbeitergasse 4/4, 1050 Wien  
 <i class="fas fa-fw fa-envelope"></i> <a href="mailto:praxis@vetcat.at">praxis@vetcat.at</a>  
-<i class="fas fa-fw fa-phone"></i> <a href="tel: + 43 1 54 54 976">+43 1 54 54 976</a>
+<i class="fas fa-fw fa-phone"></i> <a href="tel:+4315454976">+43 1 54 54 976</a>
 {: .notice}
 
 **Nuestro horario de apertura:**
