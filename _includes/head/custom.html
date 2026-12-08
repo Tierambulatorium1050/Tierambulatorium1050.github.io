@@ -5,3 +5,6 @@
 {% if page.path == "index.markdown" or page.url == "/" or page.url == "/buchungstool/" or page.url == "/kontakt/" %}
 <link rel="stylesheet" href="{{ '/assets/css/praxiskontakt.css' | relative_url }}">
 {% endif %}
+{% if page.url == "/ratgeber/" %}
+<link rel="stylesheet" href="{{ '/assets/css/ratgeber/ratgeber-galerie.css' | relative_url }}">
+{% endif %}
