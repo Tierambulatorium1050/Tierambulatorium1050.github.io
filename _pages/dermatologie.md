@@ -26,7 +26,7 @@ Ständiges Kratzen, Lecken oder Kopfschütteln kann für Tiere sehr belastend se
 
 Parasiten, Infektionen, allergische Erkrankungen und weitere Ursachen können ähnliche Veränderungen auslösen. Manchmal wirken mehrere Faktoren zusammen. Auch vermehrtes Putzen bei einer Katze kann ein Hinweis auf Juckreiz sein.
 
-Rötungen, kahle Stellen, Schuppen, unangenehmer Geruch oder wiederkehrende Ohrenprobleme sollten untersucht werden. Das Aussehen allein reicht meist nicht für eine sichere Diagnose.
+Rötungen, kahle Stellen, Schuppen, unangenehmer Geruch oder [wiederkehrende Ohrenprobleme](/ohrenentzuendung/) sollten untersucht werden. Das Aussehen allein reicht meist nicht für eine sichere Diagnose.
 
 ## Ihre Beobachtungen helfen uns
 
@@ -48,7 +48,7 @@ Bitte verwenden Sie Medikamente oder Ohrentropfen nicht eigenständig weiter, we
 
 ## Wann sollten Sie sich rasch melden?
 
-Starke Schmerzen, eine plötzlich geschwollene Ohrmuschel oder rasch zunehmende Hautveränderungen sollten zeitnah abgeklärt werden. Bei Gesichtsschwellung zusammen mit Atemproblemen ist sofortige tierärztliche Hilfe nötig.
+Starke Schmerzen, eine plötzlich geschwollene Ohrmuschel oder rasch zunehmende Hautveränderungen wie [wachsende Knoten](/knoten-haut/) sollten zeitnah abgeklärt werden. Bei Gesichtsschwellung zusammen mit Atemproblemen ist sofortige tierärztliche Hilfe nötig.
 
 Sie müssen die Ursache nicht selbst herausfinden. Wir gehen die nächsten Schritte mit Ihnen gemeinsam durch.
 

@@ -16,21 +16,21 @@ feature_row:
   - image_path: /assets/images/juan.jpeg
     alt: "Fachgebiete"
     title: "Fachgebiete"
-    excerpt: "Innere Medizin, Gynäkologie, Urologie, [Dermatologie](/dermatologie/), [Kardiologie](/kardiologie/), Orthopädie, [Chirurgie](/chirurgie/), [Zahnbehandlung](/zahnmedizin/), Ophthalmologie"
+    excerpt: "Innere Medizin, Gynäkologie, Urologie, [Dermatologie](/dermatologie/), [Kardiologie](/kardiologie/), Orthopädie, [Chirurgie](/chirurgie/), [Zahnbehandlung](/zahnmedizin/), [Ophthalmologie](/augenuntersuchung/)"
     url: "/fachgebiete/"
     btn_label: "Mehr lesen"
     btn_class: "btn--inverse"
   - image_path: /assets/images/blutdruck.jpeg
     alt: "Diagnostik"
     title: "Diagnostik"
-    excerpt: "[Digitales Röntgen](/digitales-roentgen/), [Ultraschall](/ultraschall/), EKG, [In-House Labor](/in-house-labor/), Blutdruckmessung"
+    excerpt: "[Digitales Röntgen](/digitales-roentgen/), [Ultraschall](/ultraschall/), EKG, [In-House Labor](/in-house-labor/), [Blutdruckmessung](/blutdruckmessung/)"
     url: "/diagnostik/"
     btn_label: "Mehr lesen"
     btn_class: "btn--inverse"
   - image_path: /assets/images/kitten.jpg
     alt: "Medizinische Betreuung"
     title: "Medizinische Betreuung"
-    excerpt: "[Gesundheitsvorsorge](/vorsorge-impfungen/), Altersvorsorge, [Ernährungsberatung / B.A.R.F.E.N.](/ernaehrungsberatung/), Chippen & EU-Impfpass, Hausbesuche, Hausapotheke, [Impfberatung](/vorsorge-impfungen/), [Nagerberatung](/kleine-heimtiere/), Stationäre Aufnahme möglich"
+    excerpt: "[Gesundheitsvorsorge](/vorsorge-impfungen/), [Altersvorsorge](/seniorenvorsorge/), [Ernährungsberatung / B.A.R.F.E.N.](/ernaehrungsberatung/), Chippen & EU-Impfpass, Hausbesuche, Hausapotheke, [Impfberatung](/vorsorge-impfungen/), [Nagerberatung](/kleine-heimtiere/), Stationäre Aufnahme möglich"
     url: "/medizinische-betreuung/"
     btn_label: "Mehr lesen"
     btn_class: "btn--inverse"
@@ -39,5 +39,7 @@ feature_row:
 Dafür haben wir alle Möglichkeiten der modernen Schulmedizin. Zusätzlich helfen komplementärmedizinische Therapien, die Selbstheilungskräfte des Körpers zu stärken und ein langfristiges Gleichgewicht wiederherzustellen.
 
 Hier finden Sie einen Überblick über die medizinischen Bereiche, unsere Möglichkeiten der Diagnostik sowie darüber hinausgehende medizinische Betreuung und Dienstleistungen für unsere Patienten.
+
+Im [Ratgeber für Hunde- und Katzenhalter](/ratgeber/) finden Sie Hinweise zu Beschwerden, zur Vorbereitung auf Untersuchungen und zur Betreuung zu Hause.
 
 {% include feature_row %}

@@ -58,6 +58,8 @@ Erkrankung frühzeitig erkannt werden, und entsprechende Therapien zeitnahe eing
 ## Weiterführende Links:
 [hyperthyreose.pdf (uni-muenchen.de)](https://www.med.vetmed.uni-muenchen.de/einrichtungen/innere_medizin/leistungen/endokrinologie/hyperthyreose.pdf){:target="_blank"}{:rel="noopener noreferrer"}
 
+Lesen Sie auch, wie eine [Blutdruckmessung](/blutdruckmessung/) abläuft und welche Untersuchungen zur [Seniorenvorsorge](/seniorenvorsorge/) gehören.
+
 [Unser Team](/team/)
 
 [Terminbuchung](/buchungstool/)

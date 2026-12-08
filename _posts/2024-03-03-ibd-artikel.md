@@ -24,6 +24,8 @@ Eine gute Zusammenarbeit zwischen Tier, Besitzer und Tierarzt ist hier ausschlag
 ## Weiterführende Links:
 [Canine inflammatory bowel disease: retrospective analysis of diagnosis and outcome in 80 cases (1995–2002)](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1748-5827.2004.tb00245.x){:target="_blank"}{:rel="noopener noreferrer"}
 
+Bei aktuellen Beschwerden hilft unser Ratgeber zu [Erbrechen und Durchfall bei Hund und Katze](/erbrechen-durchfall/) bei der Vorbereitung auf den Anruf.
+
 [Unser Team](/team/)
 
 [Terminbuchung](/buchungstool/)

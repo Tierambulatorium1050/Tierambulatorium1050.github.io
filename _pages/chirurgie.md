@@ -44,7 +44,7 @@ Von der Vorbereitung bis zum Aufwachen wird Ihr Tier aufmerksam und persönlich 
 
 Jede Narkose wird individuell geplant. Dabei berücksichtigen wir unter anderem Tierart, Alter, Gewicht, Gesundheitszustand und die Art des vorgesehenen Eingriffs. Vor der Operation untersuchen wir Ihr Tier sorgfältig. Abhängig vom Alter und möglichen Vorerkrankungen kann zusätzlich eine Blutuntersuchung sinnvoll sein.
 
-Eine Narkose lässt sich niemals vollkommen ohne Risiko durchführen. Durch eine gründliche Vorbereitung, eine auf den Patienten abgestimmte Dosierung und die kontinuierliche Überwachung können mögliche Risiken jedoch reduziert und Veränderungen frühzeitig erkannt werden.
+Eine Narkose lässt sich niemals vollkommen ohne Risiko durchführen. Durch eine [gründliche Vorbereitung](/narkose-vorbereitung/), eine auf den Patienten abgestimmte Dosierung und die kontinuierliche Überwachung können mögliche Risiken jedoch reduziert und Veränderungen frühzeitig erkannt werden.
 
 Während der Narkose überwacht ein dafür zuständiges Mitglied unseres Teams laufend wichtige Vitalwerte. Dazu gehören je nach Patient und Eingriff unter anderem Atmung, Sauerstoffsättigung, Herzfrequenz, Blutdruck, Körpertemperatur und EKG. So kann die Narkose bei Bedarf unmittelbar angepasst werden.
 
@@ -64,7 +64,7 @@ Mit dem Ende der Operation ist unsere Betreuung noch nicht abgeschlossen. Gerade
 
 Ihr Tier bleibt während des Aufwachens nicht allein. Wir kontrollieren regelmäßig Atmung, Kreislauf, Körpertemperatur und Bewusstseinszustand und sorgen für eine ruhige, geschützte Umgebung. Bei Bedarf werden Wärme, Flüssigkeit und Schmerztherapie angepasst.
 
-Erst wenn sich Ihr Tier ausreichend von der Narkose erholt hat und sein Zustand stabil ist, darf es nach Hause. Bei der Abholung erklären wir Ihnen, wie Sie Ihr Tier zu Hause betreuen, welche Medikamente gegeben werden sollen und worauf Sie in den folgenden Tagen achten müssen.
+Erst wenn sich Ihr Tier ausreichend von der Narkose erholt hat und sein Zustand stabil ist, darf es nach Hause. Bei der Abholung erklären wir Ihnen, wie Sie Ihr Tier [nach der Operation zu Hause betreuen](/operationsnachsorge/), welche Medikamente gegeben werden sollen und worauf Sie in den folgenden Tagen achten müssen.
 
 Bei Fragen oder Unsicherheiten sind wir selbstverständlich für Sie da.
 

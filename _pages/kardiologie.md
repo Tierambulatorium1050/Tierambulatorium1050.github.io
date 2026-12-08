@@ -32,7 +32,7 @@ Husten kann beim Hund viele Ursachen haben und bedeutet nicht automatisch eine H
 
 Beim Abhören beurteilen wir unter anderem Herzfrequenz, Rhythmus und mögliche Geräusche. Der Herzultraschall erlaubt einen Blick auf Herzräume, Klappen und Pumpfunktion.
 
-Ein EKG zeichnet die elektrische Aktivität des Herzens auf und kann bei der Abklärung von Rhythmusstörungen helfen. Die Blutdruckmessung ergänzt die Untersuchung bei entsprechender Fragestellung. Je nach Befund können auch Laborwerte oder Röntgenaufnahmen wichtig sein.
+Ein EKG zeichnet die elektrische Aktivität des Herzens auf und kann bei der Abklärung von Rhythmusstörungen helfen. Die [Blutdruckmessung](/blutdruckmessung/) ergänzt die Untersuchung bei entsprechender Fragestellung. Je nach Befund können auch Laborwerte oder Röntgenaufnahmen wichtig sein.
 
 Diese Methoden ergänzen sich. Nicht jedes Tier benötigt bei jedem Termin alle Untersuchungen.
 
